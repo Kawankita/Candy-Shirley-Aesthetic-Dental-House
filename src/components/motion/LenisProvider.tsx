@@ -159,7 +159,14 @@ export function LenisProvider({ children }: { children: ReactNode }) {
       start: () => lenisRef.current?.start(),
       lock: () => lenisRef.current?.stop(),
       unlock: () => lenisRef.current?.start(),
-      reset: () => lenisRef.current?.reset(),
+      // Jump to the top even while Lenis is stopped (the curtain is opaque
+      // during language switches). Avoids Lenis.reset(), which is private in
+      // some 1.3.x typings.
+      reset: () => {
+        const lenis = lenisRef.current;
+        if (lenis) lenis.scrollTo(0, { immediate: true, force: true });
+        else window.scrollTo(0, 0);
+      },
     }),
     [scrollToAnchor],
   );
