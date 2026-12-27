@@ -45,7 +45,7 @@ export function BeforeAfterSlider({ copy }: BeforeAfterSliderProps) {
       style={{ "--pos": "50%" } as CSSProperties}
     >
       <Image
-        src="/images/case-after.jpg"
+        src="/images/smile-after.jpg"
         alt={copy.afterAlt}
         fill
         sizes="(max-width: 1023px) 100vw, 56vw"
@@ -55,7 +55,7 @@ export function BeforeAfterSlider({ copy }: BeforeAfterSliderProps) {
 
       <div className="ba__before">
         <Image
-          src="/images/case-before.jpg"
+          src="/images/smile-before.jpg"
           alt={copy.beforeAlt}
           fill
           sizes="(max-width: 1023px) 100vw, 56vw"
