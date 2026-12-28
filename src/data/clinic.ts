@@ -29,7 +29,9 @@ export const CLINIC = {
   instagramHandle: "@csa.dentalhouse",
   linktreeUrl: "http://linktr.ee/cs.dentalhouse",
   mapsUrl: "https://www.google.com/maps/place/?q=place_id:ChIJS-DNP6Kr1TERROdk7CE5gL8",
-  siteUrl: "https://csadentalhouse.vercel.app",
+  siteUrl: (
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://csadentalhouse.vercel.app"
+  ).replace(/\/$/, ""),
   ogImage: "/images/og-image.jpg",
 } as const;
 

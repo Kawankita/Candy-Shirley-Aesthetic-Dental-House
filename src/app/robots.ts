@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { CLINIC } from "@/data/clinic";
 
+export const dynamic = "force-static";
+
 // Search engines and AI agents are welcome. Every group allows the whole
 // site; nothing here disallows `*`, `Google-Extended`, or any AI crawler.
 const AI_AGENTS = [
