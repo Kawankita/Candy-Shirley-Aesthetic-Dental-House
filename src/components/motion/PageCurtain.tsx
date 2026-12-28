@@ -16,6 +16,7 @@ import { useLenisControls } from "@/components/motion/LenisProvider";
 
 const SWITCH_KEY = "csa-lang-switch";
 const FADE_MS = 500;
+const INTRO_MS = 1500;
 
 interface CurtainContextValue {
   switchLanguage: (targetPath: string) => void;
@@ -46,6 +47,41 @@ export function PageCurtain({ children, tagline, city }: PageCurtainProps) {
   useEffect(() => {
     controlsRef.current = controls;
   }, [controls]);
+
+  // Intro curtain on first load and refresh: the inline head script adds
+  // .is-intro before first paint, so the branded screen covers the page
+  // immediately. Hold it briefly, then fade out and release scroll.
+  useEffect(() => {
+    const root = document.documentElement;
+    if (!root.classList.contains("is-intro")) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      root.classList.remove("is-intro");
+      controlsRef.current?.unlock?.();
+      return;
+    }
+
+    const startedAt = (window as Window & { __csaIntroStart?: number })
+      .__csaIntroStart;
+    const elapsed =
+      typeof startedAt === "number" ? performance.now() - startedAt : 0;
+    const remaining = Math.max(0, INTRO_MS - elapsed);
+
+    controlsRef.current?.lock?.();
+    const lockFrame = requestAnimationFrame(() => {
+      controlsRef.current?.lock?.();
+    });
+
+    const timer = window.setTimeout(() => {
+      root.classList.remove("is-intro");
+      controlsRef.current?.unlock?.();
+    }, remaining);
+
+    return () => {
+      cancelAnimationFrame(lockFrame);
+      window.clearTimeout(timer);
+    };
+  }, []);
 
   // Runs before paint whenever the route changes. If the navigation was a
   // language switch, the curtain is already opaque: hold it for a frame, then
@@ -94,6 +130,7 @@ export function PageCurtain({ children, tagline, city }: PageCurtainProps) {
       setSwitching(true);
 
       const root = document.documentElement;
+      root.classList.remove("is-intro");
       root.classList.remove("is-entering");
       controlsRef.current?.lock?.();
 
@@ -137,7 +174,9 @@ export function PageCurtain({ children, tagline, city }: PageCurtainProps) {
           <span className="curtain__eyebrow">ID — EN · CSA Dental House</span>
           <span className="curtain__word">CSA DENTAL</span>
           <span className="curtain__tagline">
-            {tagline} <i /> {city}
+            <span>{tagline}</span>
+            <i />
+            <span>{city}</span>
           </span>
         </div>
       </div>

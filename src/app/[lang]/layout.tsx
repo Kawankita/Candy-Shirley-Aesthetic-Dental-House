@@ -127,7 +127,8 @@ export default async function RootLayout({ children, params }: LangLayoutProps) 
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js');",
+            __html:
+              "document.documentElement.classList.add('js');if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('is-intro');window.__csaIntroStart=performance.now();window.setTimeout(function(){document.documentElement.classList.remove('is-intro');},3500);}",
           }}
         />
       </head>

@@ -57,6 +57,9 @@ export function LenisProvider({ children }: { children: ReactNode }) {
       stopInertiaOnNavigate: true,
     });
     lenisRef.current = lenis;
+    if (document.documentElement.classList.contains("is-intro")) {
+      lenis.stop();
+    }
 
     let rafId = 0;
     const raf = (time: number) => {
