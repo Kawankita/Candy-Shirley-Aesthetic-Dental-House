@@ -289,7 +289,7 @@ export function ServicesPinnedSection({ lang, dict }: ServicesPinnedSectionProps
 
         <div className="services__foot container">
           <span className="services__count">
-            <b>01</b> — {String(copy.items.length).padStart(2, "0")}
+            <b>01</b> / {String(copy.items.length).padStart(2, "0")}
           </span>
           <div className="services__progress" aria-hidden="true">
             <span ref={progressRef} />

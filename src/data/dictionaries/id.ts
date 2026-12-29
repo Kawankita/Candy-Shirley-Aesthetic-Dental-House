@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 export const id: Dictionary = {
   meta: {
-    title: "Candy Shirley Aesthetic (CSA) Dental House — Dokter Gigi Estetika Pekanbaru",
+    title: "Candy Shirley Aesthetic (CSA) Dental House | Dokter Gigi Estetika Pekanbaru",
     description:
       "CSA Dental House adalah klinik gigi estetika dan umum di Air Hitam, Payung Sekaki, Pekanbaru. Rating 5.0 dari 709 ulasan Google. Konsultasi veneer, whitening, behel, scaling, dan perawatan gigi anak via WhatsApp.",
     ogLocale: "id_ID",
@@ -15,7 +15,7 @@ export const id: Dictionary = {
       "scaling gigi Pekanbaru",
       "bleaching gigi Pekanbaru",
     ],
-    ogAlt: "CSA Dental House — Aesthetic Dental House di Pekanbaru",
+    ogAlt: "CSA Dental House · Aesthetic Dental House di Pekanbaru",
   },
   a11y: {
     skipToContent: "Lewati ke konten utama",
@@ -48,21 +48,18 @@ export const id: Dictionary = {
     openHoursShort: "Senin–Sabtu 09.00–21.00 · Minggu 09.00–15.00",
   },
   hero: {
-    badge: "Aesthetic Dental House · Pekanbaru",
     title: "Senyum sehat dimulai dari<br/><em>sentuhan estetika.</em>",
-    lead: "Perawatan gigi estetika dan umum yang tenang, terencana, dan manusiawi — dari konsultasi pertama sampai senyum yang Anda percayai.",
+    lead: "Perawatan gigi estetika dan umum yang tenang, terencana, dan manusiawi, dari konsultasi pertama sampai senyum yang Anda percayai.",
     rating: "5.0/5 · 709+ ulasan Google",
     cta: "Buat Janji via WhatsApp",
     secondary: "Lihat layanan",
     scrollHint: "Gulir",
-    darkBadge: "The CSA Film",
     darkCaption: "Ruang, tangan, dan cerita di balik senyum.",
-    darkMeta: "Air Hitam · Pekanbaru",
     filmLabel: "Film profil · CSA Dental House",
     filmPosterAlt: "Suasana klinik CSA Dental House di Pekanbaru",
     heroImageAlt: "Close-up senyum natural dengan gigi sehat dan rapi",
     scrollLabel: "Gulir ke bagian tentang CSA",
-    editorialIndex: "01 — 10",
+    editorialIndex: "01 / 10",
     locationLine: "Air Hitam, Payung Sekaki, Pekanbaru",
     openStatus: "Buka setiap hari",
   },
@@ -88,7 +85,7 @@ export const id: Dictionary = {
     labelNo: "02",
     label: "Layanan",
     title: "Angka menunjukkan capaian kami.<br/><em>Ini perawatan yang kami kerjakan.</em>",
-    lead: "Dari sentuhan estetika hingga kebutuhan keluarga — setiap rencana dimulai dari diagnosis, bukan tebakan.",
+    lead: "Dari sentuhan estetika hingga kebutuhan keluarga: setiap rencana dimulai dari diagnosis, bukan tebakan.",
     hint: "Gulir untuk menjelajah",
     mobileHint: "Geser kartu",
     cta: "Tanya via WhatsApp",
@@ -172,7 +169,7 @@ export const id: Dictionary = {
     labelNo: "03",
     label: "Tim Dokter",
     title: "Siapa saja bisa mengenakan jas putih.<br/><em>Tidak semua siap memegang presisi.</em>",
-    lead: "Setiap dokter di CSA Dental House membawa pendekatannya sendiri — dengan satu standar: mendengar dulu, menjelaskan dengan jelas, merawat dengan lembut.",
+    lead: "Setiap dokter di CSA Dental House membawa pendekatannya sendiri, dengan satu standar: mendengar dulu, menjelaskan dengan jelas, merawat dengan lembut.",
     items: [
       {
         id: "candy",
@@ -224,7 +221,7 @@ export const id: Dictionary = {
     caseLabel: "Studi kasus ilustratif",
     caseTitle: "Aesthetic Veneer & Smile Design",
     caseDescription:
-      "Pendekatan bertahap untuk merapikan bentuk, warna, dan harmoni senyum — dimulai dari konsultasi dan dokumentasi, lalu evaluasi bersama sebelum tindakan.",
+      "Pendekatan bertahap untuk merapikan bentuk, warna, dan harmoni senyum, dimulai dari konsultasi dan dokumentasi, lalu evaluasi bersama sebelum tindakan.",
     facts: [
       { label: "Kategori", value: "Estetika" },
       { label: "Tindakan", value: "Aesthetic Veneer & Smile Design" },
@@ -283,7 +280,7 @@ export const id: Dictionary = {
     labelNo: "06",
     label: "FAQ",
     title: "Jawaban atas pertanyaan yang <em>paling sering diajukan.</em>",
-    lead: "Dari rasa nyeri sampai jadwal akhir pekan — kami percaya pasien yang paham akan lebih tenang di kursi perawatan.",
+    lead: "Dari rasa nyeri sampai jadwal akhir pekan, kami percaya pasien yang paham akan lebih tenang di kursi perawatan.",
     items: [
       {
         id: "pain",
@@ -323,7 +320,7 @@ export const id: Dictionary = {
       },
     ],
     asideTitle: "Masih ada pertanyaan lain?",
-    asideText: "Tanyakan langsung kepada tim kami — kami bantu arahkan ke layanan atau dokter yang paling sesuai.",
+    asideText: "Tanyakan langsung kepada tim kami. Kami bantu arahkan ke layanan atau dokter yang paling sesuai.",
     asideCta: "Tanya via WhatsApp",
     expandLabel: "Buka jawaban",
   },
@@ -331,7 +328,7 @@ export const id: Dictionary = {
     labelNo: "07",
     label: "Mulai Percakapan",
     title: "Siap berhenti menyembunyikan <em>senyum Anda?</em>",
-    lead: "Ceritakan keluhan atau keinginan Anda. Kami bantu menemukan langkah pertama yang paling masuk akal — tanpa tekanan.",
+    lead: "Ceritakan keluhan atau keinginan Anda. Kami bantu menemukan langkah pertama yang paling masuk akal, tanpa tekanan.",
     button: "Booking via WhatsApp",
     micro: "Balasan tim pada jam operasional · Senin–Sabtu 09.00–21.00 WIB · Minggu 09.00–15.00 WIB",
     mediaBadge: "CSA Dental House · Pekanbaru",
@@ -344,8 +341,8 @@ export const id: Dictionary = {
     labelNo: "08",
     label: "Lokasi",
     title: "Satu rumah untuk <em>senyum Anda</em> di Pekanbaru.",
-    lead: "Berada di Air Hitam, Payung Sekaki — mudah dijangkau dari berbagai penjuru kota.",
-    clinicName: "CSA Dental House — Air Hitam",
+    lead: "Berada di Air Hitam, Payung Sekaki, mudah dijangkau dari berbagai penjuru kota.",
+    clinicName: "CSA Dental House, Air Hitam",
     addressLines: [
       "Jl. Angkasa No.10B",
       "Kel. Air Hitam, Kec. Payung Sekaki",

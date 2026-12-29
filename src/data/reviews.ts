@@ -51,8 +51,8 @@ export const REVIEWS: ReviewRecord[] = [
     rating: 5,
     order: 5,
     quote: {
-      id: "Kliniknya bersih, terang, dan nyaman. Anak maupun orang dewasa sama-sama merasa diterima — tidak ada yang terburu-buru.",
-      en: "The clinic is clean, bright, and comfortable. Children and adults both feel welcome here — nobody is ever rushed.",
+      id: "Kliniknya bersih, terang, dan nyaman. Anak maupun orang dewasa sama-sama merasa diterima, tidak ada yang terburu-buru.",
+      en: "The clinic is clean, bright, and comfortable. Children and adults both feel welcome here, nobody is ever rushed.",
     },
   },
   {

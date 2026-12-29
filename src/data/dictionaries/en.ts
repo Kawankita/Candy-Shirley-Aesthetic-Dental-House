@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Candy Shirley Aesthetic (CSA) Dental House — Aesthetic Dentist in Pekanbaru",
+    title: "Candy Shirley Aesthetic (CSA) Dental House | Aesthetic Dentist in Pekanbaru",
     description:
       "CSA Dental House is an aesthetic and general dental clinic in Air Hitam, Payung Sekaki, Pekanbaru. Rated 5.0 from 709 Google reviews. Ask about veneers, whitening, braces, scaling, and kids' dentistry via WhatsApp.",
     ogLocale: "en_US",
@@ -15,7 +15,7 @@ export const en: Dictionary = {
       "teeth whitening Pekanbaru",
       "dental scaling Pekanbaru",
     ],
-    ogAlt: "CSA Dental House — Aesthetic Dental House in Pekanbaru",
+    ogAlt: "CSA Dental House · Aesthetic Dental House in Pekanbaru",
   },
   a11y: {
     skipToContent: "Skip to main content",
@@ -48,21 +48,18 @@ export const en: Dictionary = {
     openHoursShort: "Mon–Sat 09.00–21.00 · Sun 09.00–15.00",
   },
   hero: {
-    badge: "Aesthetic Dental House · Pekanbaru",
     title: "Healthy smiles begin with<br/><em>an aesthetic touch.</em>",
-    lead: "Calm, considered aesthetic and general dentistry — from the first conversation to a smile you no longer feel the need to hide.",
+    lead: "Calm, considered aesthetic and general dentistry, from the first conversation to a smile you no longer feel the need to hide.",
     rating: "5.0/5 · 709+ Google reviews",
     cta: "Book via WhatsApp",
     secondary: "Explore services",
     scrollHint: "Scroll",
-    darkBadge: "The CSA Film",
     darkCaption: "The room, the hands, and the story behind the smile.",
-    darkMeta: "Air Hitam · Pekanbaru",
     filmLabel: "Profile film · CSA Dental House",
     filmPosterAlt: "The calm interior of CSA Dental House in Pekanbaru",
     heroImageAlt: "Close-up of a natural smile with healthy, aligned teeth",
     scrollLabel: "Scroll to the about section",
-    editorialIndex: "01 — 10",
+    editorialIndex: "01 / 10",
     locationLine: "Air Hitam, Payung Sekaki, Pekanbaru",
     openStatus: "Open every day",
   },
@@ -88,7 +85,7 @@ export const en: Dictionary = {
     labelNo: "02",
     label: "Services",
     title: "The figures show what we've done.<br/><em>Here is the work itself.</em>",
-    lead: "From an aesthetic finishing touch to everyday family care — every plan starts with a diagnosis, never a guess.",
+    lead: "From an aesthetic finishing touch to everyday family care: every plan starts with a diagnosis, never a guess.",
     hint: "Scroll to explore",
     mobileHint: "Swipe the cards",
     cta: "Ask via WhatsApp",
@@ -172,7 +169,7 @@ export const en: Dictionary = {
     labelNo: "03",
     label: "Our Doctors",
     title: "Anyone can wear a white coat.<br/><em>Not everyone can hold precision.</em>",
-    lead: "Every doctor at CSA Dental House brings their own approach — with one shared standard: listen first, explain clearly, treat gently.",
+    lead: "Every doctor at CSA Dental House brings their own approach, with one shared standard: listen first, explain clearly, treat gently.",
     items: [
       {
         id: "candy",
@@ -224,7 +221,7 @@ export const en: Dictionary = {
     caseLabel: "Illustrative case study",
     caseTitle: "Aesthetic Veneers & Smile Design",
     caseDescription:
-      "A staged approach to refining shape, shade, and harmony — starting with a consultation and photo records, then reviewing the plan together before any treatment begins.",
+      "A staged approach to refining shape, shade, and harmony, starting with a consultation and photo records, then reviewing the plan together before any treatment begins.",
     facts: [
       { label: "Category", value: "Aesthetic" },
       { label: "Treatment", value: "Aesthetic Veneers & Smile Design" },
@@ -283,7 +280,7 @@ export const en: Dictionary = {
     labelNo: "06",
     label: "FAQ",
     title: "Answers to the questions <em>patients ask us most.</em>",
-    lead: "From nervousness to weekend hours — we believe a patient who understands feels calmer in the chair.",
+    lead: "From nervousness to weekend hours, we believe a patient who understands feels calmer in the chair.",
     items: [
       {
         id: "pain",
@@ -323,7 +320,7 @@ export const en: Dictionary = {
       },
     ],
     asideTitle: "Still have another question?",
-    asideText: "Ask our team directly — we'll help point you to the right service or doctor.",
+    asideText: "Ask our team directly. We'll help point you to the right service or doctor.",
     asideCta: "Ask via WhatsApp",
     expandLabel: "Open answer",
   },
@@ -331,7 +328,7 @@ export const en: Dictionary = {
     labelNo: "07",
     label: "Start a Conversation",
     title: "Ready to stop hiding <em>your smile?</em>",
-    lead: "Tell us what's bothering you or what you'd like to change. We'll help you find the most sensible first step — with no pressure.",
+    lead: "Tell us what's bothering you or what you'd like to change. We'll help you find the most sensible first step, with no pressure.",
     button: "Book via WhatsApp",
     micro: "Team replies during opening hours · Mon–Sat 09.00–21.00 WIB · Sun 09.00–15.00 WIB",
     mediaBadge: "CSA Dental House · Pekanbaru",
@@ -344,8 +341,8 @@ export const en: Dictionary = {
     labelNo: "08",
     label: "Location",
     title: "One home for <em>your smile</em> in Pekanbaru.",
-    lead: "Located in Air Hitam, Payung Sekaki — easy to reach from across the city.",
-    clinicName: "CSA Dental House — Air Hitam",
+    lead: "Located in Air Hitam, Payung Sekaki, easy to reach from across the city.",
+    clinicName: "CSA Dental House, Air Hitam",
     addressLines: [
       "Jl. Angkasa No.10B",
       "Air Hitam, Payung Sekaki",

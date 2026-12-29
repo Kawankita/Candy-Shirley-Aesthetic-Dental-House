@@ -43,7 +43,7 @@ export function LenisProvider({ children }: { children: ReactNode }) {
     reducedRef.current = reduced;
   }, [reduced]);
 
-  // Smooth wheel scrolling — exactly one rAF driver owns lenis.raf().
+  // Smooth wheel scrolling: exactly one rAF driver owns lenis.raf().
   useEffect(() => {
     if (reduced) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;

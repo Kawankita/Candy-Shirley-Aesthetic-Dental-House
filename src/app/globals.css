@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   CSA Dental House — editorial design system
+   CSA Dental House · editorial design system
    ========================================================================== */
 
 :root {
@@ -690,7 +690,10 @@ html.is-scrolled .header {
 .header__nav {
   display: flex;
   align-items: center;
-  gap: 2.8rem;
+  gap: 0.2rem;
+  padding: 0.45rem;
+  border-radius: var(--radius-pill);
+  background: rgba(22, 20, 15, 0.045);
 }
 
 .header__link {
@@ -699,26 +702,14 @@ html.is-scrolled .header {
   font-weight: 500;
   letter-spacing: -0.005em;
   color: var(--ink-soft);
-  padding: 0.6rem 0;
-  transition: color 0.3s ease;
+  padding: 0.9rem 1.3rem;
+  border-radius: var(--radius-pill);
+  transition: color 0.3s ease, background-color 0.3s ease;
 }
 
-.header__link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 1px;
-  background: var(--ink);
-  transform: scaleX(0);
-  transform-origin: right center;
-  transition: transform 0.45s var(--ease-out);
-}
-
-.header__link:hover::after {
-  transform: scaleX(1);
-  transform-origin: left center;
+.header__link:hover {
+  color: var(--ink);
+  background: rgba(22, 20, 15, 0.07);
 }
 
 .header__actions {
@@ -1194,14 +1185,24 @@ html.is-scrolled .header {
   color: var(--white);
 }
 
+.hero__card--dark::after {
+  content: "";
+  position: absolute;
+  inset: 1.4rem;
+  z-index: 2;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: calc(var(--radius-lg) - 1.2rem);
+  pointer-events: none;
+}
+
 .hero__grain {
   z-index: 1;
+  opacity: 0.11;
 }
 
 .hero__top,
 .hero__content,
 .hero__scroll,
-.hero__dark-top,
 .hero__dark-bottom {
   position: relative;
   z-index: 2;
@@ -1210,32 +1211,8 @@ html.is-scrolled .header {
 .hero__top {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 2rem;
-}
-
-.hero__badge,
-.hero__dark-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.9rem;
-  font-size: 1.15rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  line-height: 1;
-}
-
-.hero__badge i,
-.hero__dark-badge i {
-  width: 0.7rem;
-  height: 0.7rem;
-  border-radius: 50%;
-  background: var(--champagne-deep);
-}
-
-.hero__dark-badge i {
-  background: var(--champagne);
 }
 
 .hero__index {
@@ -1393,29 +1370,15 @@ html.is-scrolled .header {
 
 .hero__watermark {
   position: absolute;
-  right: 2.8rem;
-  top: 46%;
+  right: 2.2rem;
+  top: 40%;
   z-index: 1;
   font-family: var(--font-display);
-  font-size: 15rem;
+  font-size: 17rem;
   line-height: 0.8;
-  color: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.13);
   pointer-events: none;
   user-select: none;
-}
-
-.hero__dark-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-}
-
-.hero__dark-meta {
-  font-size: 1.15rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.66);
 }
 
 .hero__dark-bottom {
@@ -1464,15 +1427,9 @@ html.is-scrolled .header {
   color: rgba(255, 255, 255, 0.72);
 }
 
-.hero__film-note i {
-  width: 2.4rem;
-  height: 1px;
-  background: rgba(255, 255, 255, 0.3);
-}
-
 .hero__film-note small {
   font-size: 1.05rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(255, 255, 255, 0.55);
 }
 
 /* ---------- About --------------------------------------------------------- */
@@ -1684,7 +1641,7 @@ html.is-scrolled .header {
   color: var(--gray);
 }
 
-/* ---------- Services — pinned horizontal ---------------------------------- */
+/* ---------- Services · pinned horizontal ---------------------------------- */
 
 .services {
   position: relative;
@@ -4386,6 +4343,11 @@ html.is-scrolled .header {
     min-height: 52rem;
   }
 
+  .hero__card--dark::after {
+    inset: 0.9rem;
+    border-radius: calc(2.4rem - 0.8rem);
+  }
+
   .hero__content {
     padding-top: 3.6rem;
   }
@@ -4416,10 +4378,6 @@ html.is-scrolled .header {
 
   .hero__dark-caption {
     font-size: 2.1rem;
-  }
-
-  .hero__film-note small {
-    display: none;
   }
 
   .about,

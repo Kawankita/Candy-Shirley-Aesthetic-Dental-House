@@ -66,7 +66,7 @@ export function Header({ lang, dict }: HeaderProps) {
     <>
       <header className="header">
         <div className="header__inner">
-          <a href="#top" className="header__logo" onClick={closeMenu} aria-label={`${CLINIC.shortName} — ${dict.header.menuMeta}`}>
+          <a href="#top" className="header__logo" onClick={closeMenu} aria-label={`${CLINIC.shortName} · ${dict.header.menuMeta}`}>
             CSA DENTAL
           </a>
 

@@ -20,10 +20,6 @@ export function HeroSection({ lang, dict }: HeroSectionProps) {
         <article className="hero__card hero__card--light">
           <div className="hero__grain" aria-hidden="true" />
           <div className="hero__top">
-            <span className="hero__badge">
-              <i aria-hidden="true" />
-              {copy.badge}
-            </span>
             <span className="hero__index">{copy.editorialIndex}</span>
           </div>
 
@@ -84,21 +80,11 @@ export function HeroSection({ lang, dict }: HeroSectionProps) {
             CSA
           </span>
 
-          <div className="hero__dark-top">
-            <span className="hero__dark-badge">
-              <i aria-hidden="true" />
-              {copy.darkBadge}
-            </span>
-            <span className="hero__dark-meta">{copy.darkMeta}</span>
-          </div>
-
           <div className="hero__dark-bottom">
             <p className="hero__dark-caption">{copy.darkCaption}</p>
             <div className="hero__film-row">
               <div id="hero-video-slot" className="hero__video" aria-hidden="true" />
               <div className="hero__film-note">
-                <span>{copy.filmLabel}</span>
-                <i aria-hidden="true" />
                 <small>{copy.openStatus}</small>
               </div>
             </div>

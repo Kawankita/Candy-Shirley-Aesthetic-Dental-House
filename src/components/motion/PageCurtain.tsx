@@ -171,7 +171,7 @@ export function PageCurtain({ children, tagline, city }: PageCurtainProps) {
       <div className="curtain" aria-hidden="true">
         <div className="curtain__grain" />
         <div className="curtain__inner">
-          <span className="curtain__eyebrow">ID — EN · CSA Dental House</span>
+          <span className="curtain__eyebrow">ID / EN · CSA Dental House</span>
           <span className="curtain__word">CSA DENTAL</span>
           <span className="curtain__tagline">
             <span>{tagline}</span>
