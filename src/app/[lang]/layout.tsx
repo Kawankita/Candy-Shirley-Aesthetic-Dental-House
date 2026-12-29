@@ -41,7 +41,7 @@ const plaster = Plaster({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#f4f0e8",
+  themeColor: "#f4f7f8",
   colorScheme: "light",
 };
 

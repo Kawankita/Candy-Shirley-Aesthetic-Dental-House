@@ -5,24 +5,34 @@
    ========================================================================== */
 
 :root {
-  --black: #000000;
-  --ink: #16140f;
-  --ink-soft: #2b2822;
-  --white: #ffffff;
-  --light: #f4f0e8;
-  --light-deep: #ebe5da;
-  --paper: #faf8f3;
-  --champagne: #d9c2a3;
-  --champagne-soft: #ecdcc6;
-  --champagne-deep: #8d6f4c;
-  --blush: #e9d3cb;
-  --blush-deep: #a6786c;
-  --gray-dark: #57534a;
-  --gray: #8d887d;
-  --dark: #101010;
-  --dark-soft: #181715;
-  --line: rgba(22, 20, 15, 0.12);
-  --line-strong: rgba(22, 20, 15, 0.22);
+  /* Brand palette */
+  --color-primary: #1FB6CE;
+  --color-primary-dark: #0F8BA1;
+  --color-primary-soft: #E2F3F7;
+  --color-bg-white: #FFFFFF;
+  --color-bg-subtle: #F4F7F8;
+  --color-border: #E3E8EC;
+  --color-text-main: #1A2126;
+  --color-text-muted: #7A8690;
+
+  --black: #0e1a1f;
+  --ink: var(--color-text-main);
+  --ink-soft: #2f3c44;
+  --white: var(--color-bg-white);
+  --light: var(--color-bg-subtle);
+  --light-deep: var(--color-border);
+  --paper: #f9fbfc;
+  --champagne: var(--color-primary);
+  --champagne-soft: var(--color-primary-soft);
+  --champagne-deep: var(--color-primary-dark);
+  --blush: #dff2f6;
+  --blush-deep: var(--color-primary-dark);
+  --gray-dark: #4f5d67;
+  --gray: var(--color-text-muted);
+  --dark: #0f1a20;
+  --dark-soft: #16262d;
+  --line: rgba(26, 33, 38, 0.12);
+  --line-strong: rgba(26, 33, 38, 0.22);
   --line-light: rgba(255, 255, 255, 0.14);
 
   --font-sans: var(--font-montserrat), "Montserrat", "Helvetica Neue", Arial, sans-serif;
@@ -264,7 +274,7 @@ main:focus {
 }
 
 .btn--light .btn__icon {
-  background: rgba(22, 20, 15, 0.08);
+  background: rgba(26, 33, 38, 0.08);
 }
 
 .btn--light:hover {
@@ -277,7 +287,7 @@ main:focus {
 }
 
 .btn--champagne .btn__icon {
-  background: rgba(22, 20, 15, 0.1);
+  background: rgba(26, 33, 38, 0.1);
 }
 
 .btn--champagne:hover {
@@ -290,7 +300,7 @@ main:focus {
 }
 
 .btn--outline .btn__icon {
-  background: rgba(22, 20, 15, 0.06);
+  background: rgba(26, 33, 38, 0.06);
 }
 
 .btn--outline:hover {
@@ -309,11 +319,11 @@ main:focus {
 }
 
 .btn--ghost .btn__icon {
-  background: rgba(22, 20, 15, 0.06);
+  background: rgba(26, 33, 38, 0.06);
 }
 
 .btn--ghost:hover {
-  background: rgba(22, 20, 15, 0.06);
+  background: rgba(26, 33, 38, 0.06);
 }
 
 .btn--lg {
@@ -663,7 +673,7 @@ html.is-intro .curtain__tagline {
 
 html.is-scrolled .header {
   background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 0.6rem 2.4rem rgba(22, 20, 15, 0.07);
+  box-shadow: 0 0.6rem 2.4rem rgba(26, 33, 38, 0.07);
 }
 
 .header__inner {
@@ -693,7 +703,7 @@ html.is-scrolled .header {
   gap: 0.2rem;
   padding: 0.45rem;
   border-radius: var(--radius-pill);
-  background: rgba(22, 20, 15, 0.045);
+  background: rgba(26, 33, 38, 0.045);
 }
 
 .header__link {
@@ -709,7 +719,7 @@ html.is-scrolled .header {
 
 .header__link:hover {
   color: var(--ink);
-  background: rgba(22, 20, 15, 0.07);
+  background: rgba(26, 33, 38, 0.07);
 }
 
 .header__actions {
@@ -969,7 +979,7 @@ html.is-scrolled .header {
   gap: 0.9rem;
   padding: 0.8rem 1.4rem;
   border-radius: var(--radius-pill);
-  background: rgba(16, 16, 16, 0.42);
+  background: rgba(15, 26, 32, 0.42);
   border: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(0.8rem);
   font-size: 1.15rem;
@@ -1062,7 +1072,7 @@ html.is-scrolled .header {
   height: 3.8rem;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.24);
-  background: rgba(16, 16, 16, 0.35);
+  background: rgba(15, 26, 32, 0.35);
   color: var(--white);
   backdrop-filter: blur(0.6rem);
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -1200,7 +1210,7 @@ html.is-scrolled .header {
 }
 
 .hero__masthead-copy--light {
-  color: #f7f3ea;
+  color: #f4f7f8;
   clip-path: inset(0 0 0 calc(50% + 0.8rem));
 }
 
@@ -1226,7 +1236,7 @@ html.is-scrolled .header {
   z-index: 0;
   background:
     radial-gradient(52% 44% at 16% 10%, rgba(255, 255, 255, 0.9), transparent 72%),
-    radial-gradient(46% 40% at 84% 30%, rgba(217, 194, 163, 0.28), transparent 74%),
+    radial-gradient(46% 40% at 84% 30%, rgba(31, 182, 206, 0.28), transparent 74%),
     radial-gradient(62% 50% at 38% 94%, rgba(255, 255, 255, 0.65), transparent 72%);
   pointer-events: none;
 }
@@ -1243,7 +1253,7 @@ html.is-scrolled .header {
   z-index: 0;
   background:
     radial-gradient(56% 46% at 20% 14%, rgba(255, 255, 255, 0.09), transparent 72%),
-    radial-gradient(52% 48% at 84% 62%, rgba(141, 111, 76, 0.28), transparent 74%),
+    radial-gradient(52% 48% at 84% 62%, rgba(15, 139, 161, 0.28), transparent 74%),
     radial-gradient(64% 54% at 40% 98%, rgba(255, 255, 255, 0.06), transparent 74%);
   pointer-events: none;
 }
@@ -1512,8 +1522,8 @@ html.is-scrolled .header {
   border-radius: 1.6rem;
   border: 1px solid rgba(255, 255, 255, 0.2);
   background:
-    radial-gradient(120% 120% at 20% 20%, rgba(217, 194, 163, 0.35), transparent 60%),
-    #1b1917;
+    radial-gradient(120% 120% at 20% 20%, rgba(31, 182, 206, 0.35), transparent 60%),
+    #16262d;
   overflow: hidden;
 }
 
@@ -1710,7 +1720,7 @@ html.is-scrolled .header {
   padding: 0.9rem 1.4rem;
   border-radius: var(--radius-pill);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(16, 16, 16, 0.4);
+  background: rgba(15, 26, 32, 0.4);
   color: rgba(255, 255, 255, 0.86);
   font-size: 1.1rem;
   letter-spacing: 0.14em;
@@ -2000,7 +2010,7 @@ html.is-scrolled .header {
   height: 4.6rem;
   margin-left: auto;
   border-radius: 50%;
-  background: rgba(22, 20, 15, 0.06);
+  background: rgba(26, 33, 38, 0.06);
 }
 
 .service-card--dark .service-card__icon {
@@ -2127,7 +2137,7 @@ html.is-scrolled .header {
 .services__progress {
   flex: 1;
   height: 1px;
-  background: rgba(22, 20, 15, 0.14);
+  background: rgba(26, 33, 38, 0.14);
   overflow: hidden;
 }
 
@@ -2206,8 +2216,8 @@ html.is-scrolled .header {
   inset: 0;
   z-index: 0;
   background:
-    radial-gradient(52% 46% at 82% 4%, rgba(217, 194, 163, 0.16), transparent 70%),
-    radial-gradient(44% 40% at 4% 92%, rgba(233, 211, 203, 0.1), transparent 70%);
+    radial-gradient(52% 46% at 82% 4%, rgba(31, 182, 206, 0.16), transparent 70%),
+    radial-gradient(44% 40% at 4% 92%, rgba(226, 243, 247, 0.1), transparent 70%);
   pointer-events: none;
 }
 
@@ -2313,15 +2323,15 @@ html.is-scrolled .header {
   border-radius: 1.8rem;
   overflow: hidden;
   isolation: isolate;
-  background: linear-gradient(150deg, #e3ceb2, #a0815b);
+  background: linear-gradient(150deg, #cdeef4, #2a8fa3);
 }
 
 .doctor--blush .doctor__photo {
-  background: linear-gradient(150deg, #efd9d1, #b38577);
+  background: linear-gradient(150deg, #e2f3f7, #7cc3d1);
 }
 
 .doctor--smoke .doctor__photo {
-  background: linear-gradient(150deg, #6d6860, #2a2724);
+  background: linear-gradient(150deg, #52646d, #1b2a31);
 }
 
 .doctor--placeholder .doctor__photo {
@@ -2336,7 +2346,7 @@ html.is-scrolled .header {
   font-size: 1.05rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  color: rgba(22, 20, 15, 0.62);
+  color: rgba(26, 33, 38, 0.62);
 }
 
 .doctor--smoke .doctor__plate-no {
@@ -2352,7 +2362,7 @@ html.is-scrolled .header {
   font-family: var(--font-display);
   font-size: 10.6rem;
   line-height: 0.9;
-  color: rgba(22, 20, 15, 0.7);
+  color: rgba(26, 33, 38, 0.7);
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
@@ -2375,7 +2385,7 @@ html.is-scrolled .header {
   font-weight: 500;
   line-height: 1.25;
   letter-spacing: -0.01em;
-  color: rgba(22, 20, 15, 0.78);
+  color: rgba(26, 33, 38, 0.78);
 }
 
 .doctor--smoke .doctor__plate-role {
@@ -2392,7 +2402,7 @@ html.is-scrolled .header {
   gap: 0.5rem;
   padding: 0.6rem 1rem;
   border-radius: var(--radius-pill);
-  background: rgba(16, 16, 16, 0.5);
+  background: rgba(15, 26, 32, 0.5);
   color: rgba(255, 255, 255, 0.86);
   font-size: 1rem;
   letter-spacing: 0.02em;
@@ -2420,7 +2430,7 @@ html.is-scrolled .header {
   height: 24rem;
   left: -7rem;
   bottom: -8rem;
-  background: rgba(16, 16, 16, 0.35);
+  background: rgba(15, 26, 32, 0.35);
 }
 
 .doctor--placeholder .doctor__orb {
@@ -2434,7 +2444,7 @@ html.is-scrolled .header {
   top: 50%;
   z-index: 1;
   height: 1px;
-  background: rgba(22, 20, 15, 0.16);
+  background: rgba(26, 33, 38, 0.16);
 }
 
 .doctor--smoke .doctor__plate-line {
@@ -2704,7 +2714,7 @@ html.is-scrolled .header {
   aspect-ratio: 916 / 700;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  background: #24211d;
+  background: #1a2126;
   isolation: isolate;
   --pos: 50%;
   --ba-thumb: 5.6rem;
@@ -2738,8 +2748,8 @@ html.is-scrolled .header {
   z-index: 2;
   pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(10, 9, 8, 0.42), transparent 26%, transparent 70%, rgba(10, 9, 8, 0.5)),
-    linear-gradient(to right, rgba(10, 9, 8, 0.28), transparent 22%, transparent 78%, rgba(10, 9, 8, 0.22));
+    linear-gradient(to bottom, rgba(9, 17, 22, 0.42), transparent 26%, transparent 70%, rgba(9, 17, 22, 0.5)),
+    linear-gradient(to right, rgba(9, 17, 22, 0.28), transparent 22%, transparent 78%, rgba(9, 17, 22, 0.22));
 }
 
 .ba__labels {
@@ -2756,7 +2766,7 @@ html.is-scrolled .header {
 .ba__badge {
   padding: 0.8rem 1.4rem;
   border-radius: var(--radius-pill);
-  background: rgba(16, 16, 16, 0.45);
+  background: rgba(15, 26, 32, 0.45);
   border: 1px solid rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(0.8rem);
   color: var(--white);
@@ -2832,7 +2842,7 @@ html.is-scrolled .header {
   transform: translateX(-50%);
   padding: 0.8rem 1.5rem;
   border-radius: var(--radius-pill);
-  background: rgba(16, 16, 16, 0.55);
+  background: rgba(15, 26, 32, 0.55);
   border: 1px solid rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(0.8rem);
   color: var(--white);
@@ -3470,8 +3480,8 @@ html.is-scrolled .header {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(78% 72% at 50% 46%, rgba(12, 11, 10, 0.4), rgba(12, 11, 10, 0.84) 100%),
-    linear-gradient(to bottom, rgba(12, 11, 10, 0.28), rgba(12, 11, 10, 0.48));
+    radial-gradient(78% 72% at 50% 46%, rgba(10, 18, 23, 0.4), rgba(10, 18, 23, 0.84) 100%),
+    linear-gradient(to bottom, rgba(10, 18, 23, 0.28), rgba(10, 18, 23, 0.48));
 }
 
 .cta__content {
@@ -3552,8 +3562,8 @@ html.is-scrolled .header {
   width: 11rem;
   height: 11rem;
   border-radius: 50%;
-  border: 1px solid rgba(217, 194, 163, 0.6);
-  background: rgba(16, 16, 16, 0.3);
+  border: 1px solid rgba(31, 182, 206, 0.6);
+  background: rgba(15, 26, 32, 0.3);
   backdrop-filter: blur(0.6rem);
   color: var(--champagne);
   transform: rotate(8deg);
@@ -3598,7 +3608,7 @@ html.is-scrolled .header {
   border-radius: 1.8rem;
   overflow: hidden;
   border: 0.5rem solid var(--white);
-  box-shadow: 0 2.4rem 4.8rem rgba(22, 20, 15, 0.28);
+  box-shadow: 0 2.4rem 4.8rem rgba(26, 33, 38, 0.28);
   background: var(--dark);
 }
 
@@ -3719,7 +3729,7 @@ html.is-scrolled .header {
   height: 4.4rem;
   border-radius: 50%;
   background: var(--white);
-  border: 1px solid rgba(22, 20, 15, 0.06);
+  border: 1px solid rgba(26, 33, 38, 0.06);
   color: var(--ink);
 }
 
@@ -3819,7 +3829,7 @@ html.is-scrolled .header {
   min-height: 60rem;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  background: #e9e2d6;
+  background: #e8f2f4;
   isolation: isolate;
 }
 
@@ -3827,29 +3837,29 @@ html.is-scrolled .header {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(60% 60% at 30% 26%, #f2ece1, transparent 70%),
-    radial-gradient(70% 70% at 80% 80%, #ddd3c1, transparent 70%),
-    #e8e0d2;
+    radial-gradient(60% 60% at 30% 26%, #f7fcfd, transparent 70%),
+    radial-gradient(70% 70% at 80% 80%, #d4e9ed, transparent 70%),
+    #e2f1f4;
 }
 
 .map__block {
   position: absolute;
   border-radius: 1.2rem;
-  background: #d7ccb9;
+  background: #d2e6ea;
   opacity: 0.75;
 }
 
 .map__block--a { left: 5%; top: 7%; width: 25%; height: 22%; }
-.map__block--b { left: 36%; top: 5%; width: 19%; height: 17%; background: #d0c3ad; }
-.map__block--c { right: 6%; top: 10%; width: 23%; height: 25%; background: #cfc2ac; }
+.map__block--b { left: 36%; top: 5%; width: 19%; height: 17%; background: #c8dfe4; }
+.map__block--c { right: 6%; top: 10%; width: 23%; height: 25%; background: #c8dfe4; }
 .map__block--d { left: 7%; bottom: 9%; width: 24%; height: 24%; }
-.map__block--e { left: 39%; bottom: 8%; width: 25%; height: 20%; background: #cfc2ac; }
+.map__block--e { left: 39%; bottom: 8%; width: 25%; height: 20%; background: #c8dfe4; }
 .map__block--f { right: 8%; bottom: 13%; width: 19%; height: 19%; }
 
 .map__road {
   position: absolute;
-  background: #f8f4ec;
-  box-shadow: 0 0 0 1px rgba(22, 20, 15, 0.05);
+  background: #f8fcfd;
+  box-shadow: 0 0 0 1px rgba(26, 33, 38, 0.05);
 }
 
 .map__road--one {
@@ -3893,7 +3903,7 @@ html.is-scrolled .header {
   width: 58%;
   height: 34%;
   border-radius: 50%;
-  background: rgba(160, 188, 197, 0.4);
+  background: rgba(31, 182, 206, 0.16);
   transform: rotate(-16deg);
   filter: blur(0.3rem);
 }
@@ -3904,7 +3914,7 @@ html.is-scrolled .header {
   font-weight: 500;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(22, 20, 15, 0.46);
+  color: rgba(26, 33, 38, 0.46);
   white-space: nowrap;
 }
 
@@ -3932,8 +3942,8 @@ html.is-scrolled .header {
   height: 8rem;
   margin: -4rem 0 0 -4rem;
   border-radius: 50%;
-  border: 1px solid rgba(141, 111, 76, 0.55);
-  background: rgba(217, 194, 163, 0.28);
+  border: 1px solid rgba(15, 139, 161, 0.55);
+  background: rgba(31, 182, 206, 0.28);
   animation: map-pulse 2.8s var(--ease-out) infinite;
   pointer-events: none;
 }
@@ -3959,7 +3969,7 @@ html.is-scrolled .header {
   border: 0.4rem solid rgba(255, 255, 255, 0.92);
   background: var(--ink);
   color: var(--champagne);
-  box-shadow: 0 1.2rem 2.8rem rgba(22, 20, 15, 0.3);
+  box-shadow: 0 1.2rem 2.8rem rgba(26, 33, 38, 0.3);
 }
 
 .map__popup {
@@ -3973,7 +3983,7 @@ html.is-scrolled .header {
   padding: 1rem 1.6rem;
   border-radius: 1.4rem;
   background: var(--white);
-  box-shadow: 0 1.2rem 3rem rgba(22, 20, 15, 0.16);
+  box-shadow: 0 1.2rem 3rem rgba(26, 33, 38, 0.16);
   text-align: center;
   white-space: nowrap;
   transform: translateX(-50%);
@@ -4056,7 +4066,7 @@ html.is-scrolled .header {
   width: 4rem;
   height: 4rem;
   border-radius: 50%;
-  border: 1px solid rgba(22, 20, 15, 0.08);
+  border: 1px solid rgba(26, 33, 38, 0.08);
   background: rgba(255, 255, 255, 0.9);
   color: var(--ink);
 }
@@ -4097,7 +4107,7 @@ html.is-scrolled .header {
   position: relative;
   margin-top: 0;
   padding-top: 8rem;
-  background: #0e0e0d;
+  background: #0e1a1f;
   color: var(--white);
   border-radius: 3.2rem 3.2rem 0 0;
   overflow: hidden;
@@ -4346,7 +4356,7 @@ html.is-scrolled .header {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  border: 1px solid rgba(22, 20, 15, 0.4);
+  border: 1px solid rgba(26, 33, 38, 0.4);
   animation: fab-wave 2.6s ease-out infinite;
   pointer-events: none;
 }
@@ -4507,7 +4517,7 @@ html.is-scrolled .header {
 
   .hero__word-mobile--light {
     font-size: clamp(5.8rem, 18vw, 15rem);
-    color: #f7f3ea;
+    color: #f4f7f8;
   }
 
   .hero__card {
