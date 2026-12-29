@@ -13,6 +13,7 @@ import {
 import type { Locale } from "@/data/clinic";
 import type { Dictionary } from "@/data/dictionaries/types";
 import { buildWhatsAppUrl, externalLinkProps } from "@/lib/whatsapp";
+import { buildDirectionsUrl } from "@/lib/maps";
 import { InstagramIcon } from "@/components/ui/InstagramIcon";
 import { SplitText } from "@/components/motion/SplitText";
 
@@ -24,6 +25,7 @@ interface LocationsSectionProps {
 export function LocationsSection({ lang, dict }: LocationsSectionProps) {
   const copy = dict.locations;
   const waUrl = buildWhatsAppUrl({ type: "general" }, lang);
+  const directionsUrl = buildDirectionsUrl();
 
   return (
     <section id="locations" className="section locations">
@@ -99,7 +101,7 @@ export function LocationsSection({ lang, dict }: LocationsSectionProps) {
             </div>
 
             <div className="locations__actions">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJS-DNP6Kr1TERROdk7CE5gL8" className="btn btn--dark" {...externalLinkProps}>
+              <a href={directionsUrl} className="btn btn--dark" {...externalLinkProps}>
                 <span>{copy.routeCta}</span>
                 <span className="btn__icon" aria-hidden="true">
                   <ArrowUpRight size={16} strokeWidth={1.8} />
@@ -164,9 +166,8 @@ export function LocationsSection({ lang, dict }: LocationsSectionProps) {
               </div>
 
               <a
-                href="https://www.google.com/maps/place/?q=place_id:ChIJS-DNP6Kr1TERROdk7CE5gL8"
+                href={directionsUrl}
                 className="map__open"
-                aria-label={copy.mapOpen}
                 {...externalLinkProps}
               >
                 <Navigation size={15} strokeWidth={1.7} aria-hidden="true" />

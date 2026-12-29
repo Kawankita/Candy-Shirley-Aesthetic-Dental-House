@@ -85,13 +85,16 @@ export interface Dictionary {
     openHoursShort: string;
   };
   hero: {
+    kicker: string;
     title: string;
     lead: string;
     rating: string;
     cta: string;
     secondary: string;
     scrollHint: string;
+    statement: string;
     darkCaption: string;
+    darkNote: string;
     filmLabel: string;
     filmPosterAlt: string;
     heroImageAlt: string;
